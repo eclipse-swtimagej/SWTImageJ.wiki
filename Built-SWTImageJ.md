@@ -44,4 +44,6 @@ To built SWTImageJ as a *.jar library use [Maven](https://maven.apache.org/) in 
 
 `mvn -f org.eclipse.swt.imagej.cbi/pom.xml clean install`
 
-To integrate more libraries with Maven and the target platform , see: https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
+To integrate more libraries with Maven and the target platform , see: 
+
+https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
