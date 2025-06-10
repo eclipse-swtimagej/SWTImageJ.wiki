@@ -2,7 +2,7 @@
 
 Eclipse SWTImageJ is a port of AWT [ImageJ](https://github.com/imagej/ImageJ) to [SWT](https://www.eclipse.org/swt/) to enhance its performance, usability, and possible integration within SWT based applications, providing users with a more responsive and intuitive interface. This project was made possible with the financial support of [Lablicate GmbH](https://lablicate.com/) and his owner Philip Wenig.
 
-### Background:
+### Background
 
 ImageJ is a powerful OpenSource scientific image processing and analysis software written in Java by Wayne Rasband and widely used across various scientific domains (see References). However, this software can not only be used as a standalone image application but can also serve as an image library for the purpose of embedding it into different scientific or non-scientific image applications. The application is well known to researchers and interested people in the domain of image analysis around the world.
 
