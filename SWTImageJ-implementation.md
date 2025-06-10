@@ -31,6 +31,7 @@ actionPerformed -> widgetSelected
 
 For the different SWT widgets the 'widgetSelected' action has to be differentiated. Here an example with different former AWT actions in combination:
 
+```Java
 public void widgetSelected(SelectionEvent e) {
 	if (e.widget instanceof org.eclipse.swt.widgets.Slider) {
 		adjustmentValueChanged(e);
@@ -48,6 +49,7 @@ public void widgetSelected(SelectionEvent e) {
 		}
 	}
 }
+```
 
 ### SWT Widgets
 
