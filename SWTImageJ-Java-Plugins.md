@@ -8,4 +8,8 @@ As known from ImageJ newly compiled plugins can be loaded dynamically with the m
 
 ## IJPluginWindowBuilderExample
 
-A simple example has been added to create Graphical User Interfaces easily with the [WindowBuilder](https://eclipse.dev/windowbuilder/) plugin of Eclipse. The SWTComposite class can be opened and edited with the WindowBuilder plugin. To compile the plugin the SWTImage jar has to be added to the classpath (simply built and add org.eclipse.swt.imagej-x.x.x-SNAPSHOT.jar to the Java classpath). Copy the compiled plugin classes to the plugins folder of SWTImageJ thus it can be loaded as a plugin and extend the Plugins menu.
+A simple example has been added to create Graphical User Interfaces easily with the [WindowBuilder](https://eclipse.dev/windowbuilder/) plugin of Eclipse. The SWTImageJ plugin is available as a plugin dependency
+
+Within this plugin the SWTComposite class can be opened and edited with the WindowBuilder plugin. 
+
+Then simply copy the edited Java class SWTComposite to the plugins folder of the SWTImageJ plugin thus it can be loaded and compiled as an ImageJ plugin and extend the Plugins menu.
