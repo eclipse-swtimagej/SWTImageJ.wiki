@@ -12,4 +12,13 @@ A simple example has been added to create Graphical User Interfaces easily with 
 
 Within this plugin the SWTComposite class can be opened and edited with the WindowBuilder plugin. 
 
-Then simply copy the edited Java class SWTComposite to the plugins folder of the SWTImageJ plugin thus it can be loaded and compiled as an ImageJ plugin and extend the Plugins menu.
+Then simply copy the edited Java class SWTComposite to the plugins folder of the SWTImageJ plugin thus it can be loaded and compiled as an ImageJ plugin and extend the Plugins menu (The plugins folder of SWTImageJ is not declared as a Java package that's why the detour).
+
+The steps are:
+
+1. Install Eclipse. Within Eclipse install the WindowBuilder plugin (Help->Install new Software).
+2. Clone and import this repository.
+3. Edit the SWTComposite in the IJPluginWindowBuilderExample plugin.
+4. Copy the composite to the plugins folder of the SWTImageJ plugin.
+5. Start SWTImageJ within Eclipse (select ij.ImageJ as the main class).
+6. Compile and run the Plugin_Shell class which calls the SWTComposite class.
