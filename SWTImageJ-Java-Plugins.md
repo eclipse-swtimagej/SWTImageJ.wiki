@@ -18,7 +18,7 @@ The steps are:
 
 1. Install Eclipse. Within Eclipse install the WindowBuilder plugin (Help->Install new Software).
 2. Clone and import this repository.
-3. Edit the SWTComposite in the IJPluginWindowBuilderExample plugin.
+3. Edit the SWTComposite.java class in the IJPluginWindowBuilderExample plugin.
 4. Copy the composite to the plugins folder of the SWTImageJ plugin.
 5. Then select the [ImageJ.java](https://github.com/eclipse-swtimagej/SWTImageJ/tree/main/org.eclipse.swt.imagej/src/ij) file (package ij) and execute the action "Run As->Java Application".
-6. Compile and run the main Plugin_Shell class which calls the SWTComposite class (SWTImageJ menu: Plugins->Compile And Run).
+6. Compile and run the main Plugin_Shell.java class which calls the SWTComposite class (SWTImageJ menu: Plugins->Compile And Run).
