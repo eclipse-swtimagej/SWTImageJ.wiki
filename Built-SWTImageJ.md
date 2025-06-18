@@ -1,6 +1,20 @@
-## Built SWTImageJ as a Desktop application
+## Built SWTImageJ as an Eclipse *.jar (not runnable)
 
 Requirements: Java JDK and Maven already installed.
+
+To built SWTImageJ as a *.jar library use [Maven](https://maven.apache.org/) in the SWTImageJ directory with:
+
+`mvn -f org.eclipse.swt.imagej.cbi/pom.xml clean install`
+
+If you build on Windows a path  in the *.pom of org.eclipse.swt.imagej.cbi project resource has to be changed (just use the pom_win.xml where the path is already corrected - rename it to pom.xml).
+
+To integrate more libraries with Maven and the target platform , see: 
+
+https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
+
+## Built SWTImageJ as a Desktop application 
+
+**Requirements**: Java JDK, Maven already installed. Built of Eclipse *.jar - see above.
 
 SWTImagej can be built as an Eclipse plugin and also as a Desktop application.
 
@@ -12,7 +26,7 @@ https://github.com/eclipse-swtimagej/SWTImageJ/blob/develop/org.eclipse.swt.imag
 
 Change your current directory to this folder.
 
-Important: Adjust the properties section in the *.pom to built SWTImageJ for your OS.
+Important: Adjust the properties section in the *.pom to built SWTImageJ for your OS. 
 
 To built SWTImageJ on the command line execute the following commands:
 
@@ -20,7 +34,9 @@ To built SWTImageJ on the command line execute the following commands:
 
 `mvn clean package -Dosgi.platform=gtk.linux.x86_64` (for Linux)
 
-`mvn clean package -Dosgi.platform=win32.win32.x86_64` (for Windows)
+`mvn clean package -Dosgi.platform=win32.win32.x86_64` (for Windows with cmd shell)
+
+`mvn clean package "-Dosgi.platform=win32.win32.x86_64"` (for Windows with PowerShell)
 
 The built will package all binaries, folders, files and SWT/Eclipse dependencies in one executable *.jar.
 
@@ -38,12 +54,6 @@ MacOSX:
 
 `java -jar -XstartOnFirstThread SWTImageJ-x.x.x-SNAPSHOT-jar-with-dependencies.jar`
 
-## Built SWTImageJ as an Eclipse *.jar (not runnable)
+Windows Extra: (given path to the *.jar with whitespaces has to be quoted): 
 
-To built SWTImageJ as a *.jar library use [Maven](https://maven.apache.org/) in the SWTImageJ directory with:
-
-`mvn -f org.eclipse.swt.imagej.cbi/pom.xml clean install`
-
-To integrate more libraries with Maven and the target platform , see: 
-
-https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
+`java -jar "C:\my export\SWTImageJ-1.5.0-SNAPSHOT-jar-with-dependencies.jar"`
