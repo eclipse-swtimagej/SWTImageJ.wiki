@@ -86,3 +86,8 @@ You have to import SWT Listeners:
 import org.eclipse.swt.events.*;
 
 See the Plugin Tool template which was ported to SWT.
+
+### Examples
+
+Some ImageJ examples are loaded from the Internet (e.g., Java source and images) in the menu "Help->Examples". The URL
+for the scripting and Java source was changed to a raw Github path (this SWTImageJ repository) to load the correct SWT examples.
