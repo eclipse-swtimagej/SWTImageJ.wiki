@@ -6,7 +6,7 @@ To built SWTImageJ as a *.jar library use [Maven](https://maven.apache.org/) in 
 
 `mvn clean install`
 
-If you build on Windows a path in the main *.pom of has to be changed (just use the pom_win.xml where the path is already corrected - rename it to pom.xml).
+If you build on Windows a path in the main *.pom has to be changed (just use the pom_win.xml where the path is already corrected - rename it to pom.xml).
 
 To integrate more libraries with Maven and the target platform , see: 
 
