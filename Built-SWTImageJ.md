@@ -4,7 +4,7 @@ Requirements: Java JDK and Maven already installed.
 
 To built SWTImageJ as a *.jar library use [Maven](https://maven.apache.org/) in the SWTImageJ directory with:
 
-`mvn -f org.eclipse.swt.imagej.cbi/pom.xml clean install`
+`mvn clean install`
 
 If you build on Windows a path  in the *.pom of org.eclipse.swt.imagej.cbi project resource has to be changed (just use the pom_win.xml where the path is already corrected - rename it to pom.xml).
 
