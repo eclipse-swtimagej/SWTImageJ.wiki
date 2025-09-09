@@ -28,15 +28,9 @@ Change your current directory to this folder.
 
 Important: Adjust the properties section in the *.pom to built SWTImageJ for your OS. 
 
-To built SWTImageJ on the command line execute the following commands:
+To built SWTImageJ on the command line execute the following commands (for all OS environments):
 
-`mvn clean package -Dosgi.platform=cocoa.macosx.aarch64` (for MacOSX aarch)
-
-`mvn clean package -Dosgi.platform=gtk.linux.x86_64` (for Linux)
-
-`mvn clean package -Dosgi.platform=win32.win32.x86_64` (for Windows with cmd shell)
-
-`mvn clean package "-Dosgi.platform=win32.win32.x86_64"` (for Windows with PowerShell)
+`mvn clean package`
 
 The built will package all binaries, folders, files and SWT/Eclipse dependencies in one executable *.jar.
 
