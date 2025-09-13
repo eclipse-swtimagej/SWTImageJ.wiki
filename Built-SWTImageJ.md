@@ -26,8 +26,6 @@ https://github.com/eclipse-swtimagej/SWTImageJ/blob/develop/org.eclipse.swt.imag
 
 Change your current directory to this folder.
 
-Important: Adjust the properties section in the *.pom to built SWTImageJ for your OS. 
-
 To built SWTImageJ on the command line execute the following commands (for all OS environments):
 
 `mvn clean package`
