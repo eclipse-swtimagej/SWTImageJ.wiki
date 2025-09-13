@@ -38,6 +38,8 @@ The built is located by default in the directory: /app/target
 
 Please also **copy** the following folders and files to the export folder of the created *.jar: **plugins**, **macros**, **luts**, **images**, **about.jpg**, **functions.html**.
 
+## Start SWTImageJ
+
 Change the directory to the directory of the export and then execute the *.jar with:
 
 **Windows and Linux:**
