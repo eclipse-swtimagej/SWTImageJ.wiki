@@ -36,18 +36,18 @@ The built will package all binaries, folders, files and SWT/Eclipse dependencies
 
 The built is located by default in the directory: /app/target
 
-Please also copy the following folders and files to the export folder of the created *.jar: plugins, macros, luts, images, about.jpg, functions.html.
+Please also **copy** the following folders and files to the export folder of the created *.jar: **plugins**, **macros**, **luts**, **images**, **about.jpg**, **functions.html**.
 
 Change the directory to the directory of the export and then execute the *.jar with:
 
-Windows and Linux:
+**Windows and Linux:**
 
 `java -jar SWTImageJ-x.x.x-SNAPSHOT-jar-with-dependencies.jar`
 
-MacOSX:
+**MacOSX:**
 
 `java -jar -XstartOnFirstThread SWTImageJ-x.x.x-SNAPSHOT-jar-with-dependencies.jar`
 
-Windows Extra: (given path to the *.jar with whitespaces has to be quoted): 
+**Windows Extra:** (given path to the *.jar with whitespaces has to be quoted): 
 
 `java -jar "C:\my export\SWTImageJ-1.5.0-SNAPSHOT-jar-with-dependencies.jar"`
