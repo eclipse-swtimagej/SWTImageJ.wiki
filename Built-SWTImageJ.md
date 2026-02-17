@@ -6,7 +6,7 @@ To built SWTImageJ as a *.jar library and Desktop application use [Maven](https:
 
 `mvn clean verify -Papp`
 
-## Desktop application built
+### Desktop application built
 
 The built will package all binaries, folders, files and SWT/Eclipse dependencies in one executable *.jar.
 
