@@ -1,14 +1,10 @@
-## Built SWTImageJ as an Eclipse *.jar (not runnable)
+## Built SWTImageJ
 
 Requirements: Java JDK and Maven already installed.
 
 To built SWTImageJ as a *.jar library and Desktop application use [Maven](https://maven.apache.org/) in the SWTImageJ directory with:
 
 `mvn clean verify -Papp`
-
-To integrate more libraries with Maven and the target platform , see: 
-
-https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
 
 ## Desktop application built
 
@@ -33,3 +29,9 @@ Change the directory to the directory of the export and then execute the *.jar w
 **Windows Extra:** (given path to the *.jar with whitespaces has to be quoted): 
 
 `java -jar "C:\my export\SWTImageJ-1.5.0-SNAPSHOT-jar-with-dependencies.jar"`
+
+## In Addition
+
+To integrate more libraries with Maven and the target platform , see: 
+
+https://www.vogella.com/tutorials/EclipseJarToPlugin/article.html
