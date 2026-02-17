@@ -10,7 +10,7 @@ To built SWTImageJ as a *.jar library and Desktop application use [Maven](https:
 
 The built will package all binaries, folders, files and SWT/Eclipse dependencies in one executable *.jar.
 
-The built which is automatically create with the above command is located by default in the directory: /app/target
+The built which is automatically created with the above command is located by default in the directory: /app/target
 
 Please also **copy** the following folders and files to the export folder of the created *.jar: **plugins**, **macros**, **luts**, **images**, **about.jpg**, **functions.html**.
 
