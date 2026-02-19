@@ -12,7 +12,9 @@ The Maven command `mvn clean verify -Papp` performs a fresh build of your projec
 
 The built will package all binaries, folders, files and SWT/Eclipse dependencies in one executable *.jar.
 
-The built which is automatically created with the above command is located by default in the SWTImageJ GIT directory: /app/target
+The built which is automatically created with the above command is located by default in the SWTImageJ GIT directory: 
+
+/app/target
 
 Please also **copy** the following folders to the export folder of the created *.jar: **plugins**, **macros**, **luts**
 
